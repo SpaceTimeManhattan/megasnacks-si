@@ -1,0 +1,13 @@
+{
+  "name": "megasnacks-si-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MEGASNACKS™ promotional site with embedded Super Intelligence Q&A. Trademark owned by Unified Field Systems LLC (U.F.S.).",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
